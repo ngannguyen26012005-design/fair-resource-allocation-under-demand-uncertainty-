@@ -104,7 +104,7 @@ fair-resource-allocation-under-demand-uncertainty/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/fair-resource-allocation-under-demand-uncertainty.git
+git clone https://github.com/ngannguyen26012005/fair-resource-allocation-under-demand-uncertainty.git
 ```
 
 2. Navigate to the project directory:
